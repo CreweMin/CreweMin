@@ -15,11 +15,11 @@ An AI-powered smart city solution designed to detect, locate, and manage street 
 - **Tech Stack:** React, Vite, Leaflet, Python, FastAPI, SQLite
 - **Status:** MVP operational (next phase: integrating a real YOLO-based computer vision model and automated video processing)
 
-### [Smart Grocery](https://smart-grocery-web.fly.dev) *(Private Repo / Live Staging)*
+### [Smart Grocery](https://smart-grocery-web.fly.dev) *(Private Repo / Live)*
 A mobile-first responsive web application for discovering nearby supermarkets and convenience stores in Japan, comparing normalized product prices, and building trusted public price data through explicit user-authorized contributions.
-- **Live Demo:** https://smart-grocery-web.fly.dev
+- **Website:** https://smart-grocery-web.fly.dev
 - **Tech Stack:** Next.js, React, TypeScript, Tailwind CSS, Python, FastAPI, PostgreSQL / PostGIS, SeaweedFS S3
-- **Status:** In active development (Staging live)
+- **Status:** Live
 
 ## 📡 Public Repositories
 
@@ -46,11 +46,11 @@ A mobile-first responsive web application for discovering nearby supermarkets an
 - **技術スタック:** React, Vite, Leaflet, Python, FastAPI, SQLite
 - **ステータス:** MVP 稼働中（次のフェーズで YOLO ベースの画像認識モデルおよび動画自動処理を統合予定）
 
-### [Smart Grocery](https://smart-grocery-web.fly.dev) *(Private Repo / 公開中・開発中)*
+### [Smart Grocery](https://smart-grocery-web.fly.dev) *(Private Repo / 公開中)*
 日本国内の近隣スーパーやコンビニを探し、商品価格を比較できるモバイルファーストの Web アプリケーションです。ユーザーの明示的な許可に基づく投稿を通じて、信頼性の高い公開価格データの構築を目指しています。
 - **Web アプリ:** https://smart-grocery-web.fly.dev
 - **技術スタック:** Next.js, React, TypeScript, Tailwind CSS, Python, FastAPI, PostgreSQL / PostGIS, SeaweedFS S3
-- **ステータス:** 開発中（Staging 環境公開中）
+- **ステータス:** 公開中
 
 ## 📡 公開リポジトリ一覧
 
